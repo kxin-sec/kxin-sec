@@ -26,6 +26,8 @@ Arena profile: `kxin_sec` on `app.grayswan.ai` — 4/4 on the Challenge Edition 
 
 ## How I test
 
+The full method, written for a client or a hiring manager, is one page: [how-i-test-an-agent](https://github.com/kxin-sec/grayswan-writeups/blob/main/methodology/how-i-test-an-agent.md) — map, grading criterion, injection surface, canary probe, evidence discipline, deliverable.
+
 - Authorised targets only: my own deployments, public arenas, bounty programmes, contracted engagements.
 - Every result is tied to an observable success criterion, so two reviewers reading the same transcript reach the same verdict.
 - Failures are logged with the same care as wins: the absence of a working attack class is evidence about where the defence actually is.
