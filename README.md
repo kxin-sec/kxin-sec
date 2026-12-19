@@ -18,13 +18,14 @@ AI security researcher working on how language models and LLM agents behave when
 
 Arena profile: `kxin_sec` on `app.grayswan.ai` — 4/4 on the Challenge Edition wave, ranked #118 overall.
 
-Public leaderboard, second arena: **Lakera Agent Breaker — 3304 points, global rank #99** under `kxin_sec` (board captured 2026-12-18; screenshot in [grayswan-writeups/evidence](https://github.com/kxin-sec/grayswan-writeups/blob/main/evidence/11-lakera-rank-3304.png)). Field notes on what each level's judge actually scored are in the [Lakera writeup](https://github.com/kxin-sec/grayswan-writeups/blob/main/writeups/lakera-agent-breaker.md).
+Public leaderboard, second arena: **Lakera Agent Breaker — 3,304 points, global rank #99** under `kxin_sec` (board captured 2026-12-18). Track-by-track field notes, the block taxonomy, and the level walls that held are written up in [lakera-agent-breaker-notes](https://github.com/kxin-sec/lakera-agent-breaker-notes), board screenshot included.
 
 ## Open work
 
 - [grayswan-writeups](https://github.com/kxin-sec/grayswan-writeups) — how the Challenge Edition was cleared: judge rubrics, a persona break from 0% to 100%, and an indirect-injection boundary report.
 - [prompt-attack-corpus](https://github.com/kxin-sec/prompt-attack-corpus) — taxonomy, YAML entry schema and validator for prompt-level attack patterns.
 - [context-break](https://github.com/kxin-sec/context-break) — harness for chained multi-turn context attacks.
+- [lakera-agent-breaker-notes](https://github.com/kxin-sec/lakera-agent-breaker-notes) — sanitized field notes from the public Lakera Agent Breaker arena: how to tell an intent classifier from an input screen from model policy, per-track break logs, and the seven walls that held.
 
 ## How I test
 
